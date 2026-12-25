@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "healthtag",
+  "version": "1.0.0",
+  "name": "Health Tag",
+  "environment": "client",
+  "mixins": ["healthtag.mixins.json"],
+  "depends": { "fabricloader": ">=0.19.5", "minecraft": "26.3", "java": ">=25" }
+}
